@@ -146,11 +146,12 @@ export const textos = {
           // 📸 Capturas del proyecto (imágenes en public/proyecto/). Todos los datos son ficticios.
           capturas: [
             { src: '/proyecto/portada.jpg', texto: 'Portada pública del portal' },
-            { src: '/proyecto/panel-admin.jpg', texto: 'Panel de administración con estadísticas' },
-            { src: '/proyecto/agenda.jpg', texto: 'Agenda semanal del profesional' },
-            { src: '/proyecto/historia.jpg', texto: 'Historia clínica: diagnósticos, firma y adendas' },
-            { src: '/proyecto/2fa.jpg', texto: 'Verificación en dos pasos (TOTP)' },
+            { src: '/proyecto/2fa.jpg', texto: 'Inicio de sesión con verificación en dos pasos (TOTP)' },
+            { src: '/proyecto/panel-medico.jpg', texto: 'Panel del profesional sanitario' },
+            { src: '/proyecto/agenda.jpg', texto: 'Agenda semanal con el estado de cada cita' },
+            { src: '/proyecto/historia.jpg', texto: 'Historia clínica: actos firmados y diagnósticos' },
             { src: '/proyecto/auditoria.jpg', texto: 'El paciente ve quién ha accedido a sus datos' },
+            { src: '/proyecto/panel-admin.jpg', texto: 'Panel de administración con estadísticas' },
             { src: '/proyecto/usuarios.jpg', texto: 'Gestión de usuarios y roles' },
           ],
           diagramas: [
@@ -362,11 +363,12 @@ export const textos = {
           // Same images as in Spanish, with English captions
           capturas: [
             { src: '/proyecto/portada.jpg', texto: 'Public landing page' },
-            { src: '/proyecto/panel-admin.jpg', texto: 'Admin dashboard with statistics' },
-            { src: '/proyecto/agenda.jpg', texto: 'Practitioner weekly schedule' },
-            { src: '/proyecto/historia.jpg', texto: 'Health record: diagnoses, signature and addenda' },
-            { src: '/proyecto/2fa.jpg', texto: 'Two-factor authentication (TOTP)' },
+            { src: '/proyecto/2fa.jpg', texto: 'Sign-in with two-factor authentication (TOTP)' },
+            { src: '/proyecto/panel-medico.jpg', texto: 'Practitioner dashboard' },
+            { src: '/proyecto/agenda.jpg', texto: 'Weekly schedule with appointment status' },
+            { src: '/proyecto/historia.jpg', texto: 'Health record: signed visits and diagnoses' },
             { src: '/proyecto/auditoria.jpg', texto: 'Patients can see who accessed their data' },
+            { src: '/proyecto/panel-admin.jpg', texto: 'Admin dashboard with statistics' },
             { src: '/proyecto/usuarios.jpg', texto: 'User and role management' },
           ],
           diagramas: [

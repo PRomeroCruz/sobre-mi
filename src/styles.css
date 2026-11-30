@@ -1718,3 +1718,42 @@ img {
     transform: none;
   }
 }
+
+/* Galería: 4 columnas iguales en escritorio, 2 en tablet y móvil */
+.galeria__miniaturas {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.galeria__miniatura {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.galeria__pie {
+  flex: 1;
+}
+
+@media (max-width: 960px) {
+  .galeria__miniaturas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .galeria__miniaturas {
+    gap: 0.6rem;
+  }
+
+  .galeria__pie {
+    font-size: 0.76rem;
+    padding: 0.5rem 0.6rem;
+  }
+}
+
+/* Las capturas son de pantalla completa (≈2:1): se muestran enteras */
+.galeria__miniatura img {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: center;
+}
