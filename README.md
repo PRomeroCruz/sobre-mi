@@ -1,69 +1,122 @@
-# Portfolio · Pablo Romero Cruz
+<div align="center">
 
-Portfolio personal hecho con **React + Vite**: bilingüe (español/inglés), con modo claro/oscuro y adaptado a móvil.
+# Pablo Romero Cruz · Portfolio
 
-## 1. Antes de nada: personalízalo
+**Desarrollador Web Junior · Full Stack**
 
-| Qué | Dónde |
+Mi web personal: quién soy, qué tecnologías uso y en qué he trabajado.
+
+[![Web](https://img.shields.io/badge/Ver_web-pablo--romero.vercel.app-3b82f6?style=for-the-badge&logo=vercel&logoColor=white)](https://pablo-romero.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pablo_Romero_Cruz-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-romero-cruz-708b95419)
+
+![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646cff?logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-f7df1e?logo=javascript&logoColor=black)
+![CSS](https://img.shields.io/badge/CSS-sin_frameworks-1572b6?logo=css3&logoColor=white)
+![Vercel](https://img.shields.io/badge/Desplegado_en-Vercel-000?logo=vercel&logoColor=white)
+
+<img src="public/proyecto/portfolio.jpg" alt="Captura de la web" width="900" />
+
+</div>
+
+---
+
+## ✨ Características
+
+- 🌍 **Bilingüe (español / inglés).** Elige el idioma según el navegador del visitante y recuerda su elección.
+- 🌗 **Modo claro y oscuro**, sin parpadeo al cargar.
+- 📱 **Adaptada a móvil**, con menú desplegable.
+- 🎞️ **Animaciones suaves:** entrada escalonada, aparición al hacer scroll, contadores que cuentan solos y brillo que sigue al ratón en las tarjetas. Se desactivan si el usuario tiene activado *reducir movimiento*.
+- 🖼️ **Galería de capturas** con visor a pantalla completa, navegable con teclado.
+- 📊 **Diagramas** de arquitectura y de la cadena de calidad del proyecto destacado.
+- 🧭 **Menú que marca la sección actual** y barra de progreso de lectura.
+- 📄 **CV descargable** en el idioma seleccionado.
+- 🔎 **SEO y redes:** etiquetas Open Graph (vista previa con foto al compartir en LinkedIn o WhatsApp) y datos estructurados para Google.
+- ♿ **Accesibilidad:** HTML semántico, navegación por teclado, enlace "saltar al contenido" y textos alternativos.
+
+## 🛠️ Tecnologías
+
+| | |
 |---|---|
-| Tu email real | `src/data.js` → `email` |
-| Tu foto | Copia tu foto a `public/foto.jpg` (vertical o cuadrada, fondo neutro) |
-| Tu CV en español | `public/cv-pablo-romero.pdf` |
-| Tu CV en inglés | `public/cv-pablo-romero-en.pdf` (si no lo tienes, copia el español con ese nombre) |
-| Cualquier texto, en los dos idiomas | `src/data.js` → bloques `es` y `en` |
-| Colores | `src/styles.css`, al principio del archivo |
+| **Interfaz** | React 18, JavaScript |
+| **Herramienta de compilación** | Vite 5 |
+| **Estilos** | CSS propio, sin librerías (variables CSS para los temas) |
+| **Logos de tecnologías** | [Devicon](https://devicon.dev) |
+| **Despliegue** | Vercel, con despliegue automático en cada `git push` |
 
-Si no hay foto, se ven tus iniciales "PR".
-La web abre en español si el navegador del visitante está en español, y en inglés si no. El botón ES/EN cambia el idioma y la web lo recuerda.
+No usa librerías de componentes, de animación ni de traducción: todo está hecho a mano con React y CSS.
 
-## 2. Probarlo en tu ordenador
+## 📁 Estructura
 
-Necesitas [Node.js](https://nodejs.org) (versión LTS). En Git Bash, dentro de la carpeta:
+```
+├── index.html              # SEO, Open Graph y datos estructurados
+├── public/
+│   ├── foto.jpg            # Foto de perfil
+│   ├── og-image.png        # Imagen al compartir el enlace
+│   ├── cv-pablo-romero*.pdf
+│   └── proyecto/           # Capturas de los proyectos
+└── src/
+    ├── data.js             # ⭐ Todos los textos de la web, en español e inglés
+    ├── idioma.jsx          # Contexto de idioma (ES / EN)
+    ├── styles.css          # Estilos, temas y animaciones
+    ├── App.jsx
+    └── components/         # Una sección o pieza por archivo
+        ├── Hero.jsx  SobreMi.jsx  Habilidades.jsx  Proyectos.jsx
+        ├── Trayectoria.jsx  Contacto.jsx  Navbar.jsx  Pie.jsx
+        └── Galeria.jsx  Diagrama.jsx  Contador.jsx  Revelar.jsx  Tecnologia.jsx
+```
+
+El contenido está separado del diseño: **para cambiar cualquier texto, proyecto o experiencia solo hay que editar `src/data.js`**.
+
+## 🚀 Ejecutarlo en local
+
+Necesitas [Node.js](https://nodejs.org) 18 o superior.
 
 ```bash
+git clone https://github.com/PRomeroCruz/sobre-mi.git
+cd sobre-mi
 npm install
 npm run dev
 ```
 
-Abre http://localhost:5173. Al guardar cambios, la web se actualiza sola.
+Abre http://localhost:5173.
 
-## 3. Subirlo a GitHub
+| Comando | Qué hace |
+|---|---|
+| `npm run dev` | Servidor de desarrollo con recarga automática |
+| `npm run build` | Genera la versión de producción en `dist/` |
+| `npm run preview` | Sirve la versión de producción en local |
 
-1. En GitHub, crea un repositorio nuevo llamado `sobre-mi` (público y sin README).
-2. En Git Bash, dentro de la carpeta del proyecto:
+## 📬 Contacto
+
+**Pablo Andrés Romero Cruz** · Linares (Jaén), España
+
+- 🌐 [pablo-romero.vercel.app](https://pablo-romero.vercel.app)
+- ✉️ [parocruz18@gmail.com](mailto:parocruz18@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/pablo-romero-cruz-708b95419)
+- 🐙 [GitHub](https://github.com/PRomeroCruz)
+
+---
+
+<details>
+<summary>🇬🇧 <b>English</b></summary>
+
+<br>
+
+Personal portfolio of **Pablo Romero Cruz**, Junior Full Stack Web Developer from Linares (Jaén), Spain.
+Built with **React 18 + Vite** and hand-written CSS, with no UI, animation or translation libraries.
+
+**Features:** bilingual (Spanish / English), light and dark mode, responsive, scroll and hover animations
+(respecting *reduced motion*), screenshot gallery with a full-screen viewer, project diagrams, active-section
+navigation, downloadable CV, Open Graph and structured data, and keyboard accessibility.
+
+All content lives in `src/data.js`, so texts can be changed without touching the components.
 
 ```bash
-git init
-git add .
-git commit -m "Primera versión del portfolio"
-git branch -M main
-git remote add origin https://github.com/PRomeroCruz/sobre-mi.git
-git push -u origin main
+npm install
+npm run dev   # http://localhost:5173
 ```
 
-## 4. Publicarlo en Vercel (gratis y activo siempre)
+Live site: **[pablo-romero.vercel.app](https://pablo-romero.vercel.app)**
 
-1. Entra en https://vercel.com y elige **Continue with GitHub**.
-2. **Add New… → Project** → busca `sobre-mi` → **Import**.
-3. Vercel detecta Vite solo. Pulsa **Deploy**.
-4. En 1 minuto tienes la URL (tipo `sobre-mi-xxxx.vercel.app`). Puedes cambiarla en
-   **Settings → Domains**, por ejemplo a `pablo-romero.vercel.app`.
-
-A partir de aquí, cada vez que hagas cambios:
-
-```bash
-git add .
-git commit -m "Describe el cambio"
-git push
-```
-
-Y Vercel publica la versión nueva automáticamente.
-
-## 5. Después de publicarlo
-
-- En `index.html`, cambia `https://pablo-romero.vercel.app` por tu URL real (aparece 3 veces).
-  Así, al compartir el enlace en LinkedIn o WhatsApp saldrá la tarjeta con tu foto (`public/og-image.png`).
-  Puedes comprobar cómo se ve en https://www.linkedin.com/post-inspector/
-
-- Pon la URL en tu CV, en LinkedIn (sección "Destacado" o en el perfil) y en tu GitHub.
-- Añade proyectos nuevos en `src/data.js` cuando los tengas.
+</details>
