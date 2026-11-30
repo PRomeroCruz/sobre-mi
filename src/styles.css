@@ -1757,3 +1757,393 @@ img {
   object-fit: cover;
   object-position: center;
 }
+
+/* ============================================================
+   MEJORAS INSPIRADAS EN OTROS PORTFOLIOS
+   ============================================================ */
+
+/* --- Cabecera con más impacto --- */
+.hero__saludo {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--texto-suave);
+  margin-bottom: 0.3rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6.5vw, 4.8rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  padding-bottom: 0.08em;
+}
+
+.hero__puesto {
+  color: var(--texto);
+  font-size: clamp(1.2rem, 2.3vw, 1.55rem);
+  font-weight: 600;
+  margin-top: 0.6rem;
+}
+
+.hero__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+}
+
+.hero__stack li {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: var(--superficie);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.hero__stack li:hover {
+  border-color: var(--acento);
+  transform: translateY(-2px);
+}
+
+.hero__resumen {
+  margin-top: 1.4rem;
+}
+
+/* --- Logos de tecnologías --- */
+.tecnologia {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.tecnologia__logo {
+  width: 1.05em;
+  height: 1.05em;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+[data-tema='oscuro'] .tecnologia__logo--invertir {
+  filter: invert(1);
+}
+
+.tecnologia__punto {
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--boton), var(--acento-2));
+  flex-shrink: 0;
+  margin-inline: 0.27em;
+}
+
+/* Al pasar el ratón por un chip relleno de azul, el logo se ve en blanco */
+.chip:hover .tecnologia__logo {
+  filter: brightness(0) invert(1);
+}
+
+/* --- Portada de cada proyecto --- */
+.tarjeta.proyecto {
+  overflow: hidden;
+}
+
+.proyecto__portada {
+  display: block;
+  margin: -2rem -2rem 0.4rem;
+  border-bottom: 1px solid var(--borde);
+  background: var(--fondo-alterno);
+  overflow: hidden;
+}
+
+.proyecto__portada .galeria__navegador {
+  border-bottom: 1px solid var(--borde);
+}
+
+.proyecto__portada img {
+  width: 100%;
+  aspect-ratio: 2.6 / 1;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.proyecto:hover .proyecto__portada img {
+  transform: scale(1.03);
+}
+
+/* La línea de degradado del destacado queda por encima de la portada */
+.proyecto--destacado::before {
+  z-index: 2;
+}
+
+/* Botones Código / Demo como en la otra web */
+.proyecto__enlaces a {
+  padding: 0.5rem 0.95rem;
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+  background: var(--fondo-alterno);
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.proyecto__enlaces a:hover {
+  text-decoration: none;
+  border-color: var(--acento);
+}
+
+.proyecto__enlaces a + a {
+  background: var(--boton);
+  border-color: var(--boton);
+  color: #fff;
+}
+
+.proyecto__enlaces a + a:hover {
+  background: var(--boton-hover);
+}
+
+/* --- Trayectoria en zigzag --- */
+.zigzag {
+  position: relative;
+  max-width: 980px;
+  margin-inline: auto;
+}
+
+.zigzag::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(var(--boton), var(--acento-2));
+  opacity: 0.6;
+}
+
+.zigzag__item {
+  position: relative;
+  display: flex;
+  padding-bottom: 2rem;
+}
+
+.zigzag__item:last-child {
+  padding-bottom: 0;
+}
+
+.zigzag__item--izq {
+  justify-content: flex-start;
+}
+
+.zigzag__item--der {
+  justify-content: flex-end;
+}
+
+.zigzag__tarjeta {
+  width: calc(50% - 2.5rem);
+}
+
+.zigzag__punto {
+  position: absolute;
+  left: 50%;
+  top: 1.6rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  border: 3px solid var(--fondo);
+  box-shadow: 0 0 0 2px var(--boton);
+  background: var(--boton);
+  z-index: 1;
+  transition: transform 0.25s;
+}
+
+.zigzag__punto--formacion {
+  background: var(--acento-2);
+  box-shadow: 0 0 0 2px var(--acento-2);
+}
+
+.zigzag__item:hover .zigzag__punto {
+  transform: translateX(-50%) scale(1.3);
+}
+
+/* Pequeña flecha de la tarjeta hacia la línea */
+.zigzag__item--izq .zigzag__tarjeta::before,
+.zigzag__item--der .zigzag__tarjeta::before {
+  content: '';
+  position: absolute;
+  top: 1.75rem;
+  width: 12px;
+  height: 12px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  transform: rotate(45deg);
+}
+
+.zigzag__item--izq .zigzag__tarjeta::before {
+  right: -7px;
+  border-left: none;
+  border-bottom: none;
+}
+
+.zigzag__item--der .zigzag__tarjeta::before {
+  left: -7px;
+  border-right: none;
+  border-top: none;
+}
+
+.zigzag__cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.zigzag__tipo {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  color: var(--boton);
+  background: color-mix(in srgb, var(--boton) 14%, transparent);
+}
+
+.zigzag__tipo--formacion {
+  color: var(--acento-2);
+  background: color-mix(in srgb, var(--acento-2) 14%, transparent);
+}
+
+.zigzag__fecha {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--acento);
+}
+
+.zigzag__tarjeta h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.2rem;
+}
+
+.zigzag__lugar {
+  color: var(--texto-suave);
+  font-weight: 500;
+  font-size: 0.93rem;
+}
+
+.zigzag__texto {
+  color: var(--texto-suave);
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+/* --- Contacto con iconos redondos --- */
+.contacto__iconos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 0.5rem;
+}
+
+.contacto__icono {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.contacto__circulo {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1px solid var(--borde);
+  background: var(--superficie);
+  color: var(--texto);
+  box-shadow: var(--sombra);
+  transition: transform 0.25s, background-color 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.25s;
+}
+
+.contacto__circulo svg {
+  width: 24px;
+  height: 24px;
+}
+
+.contacto__icono:hover {
+  color: var(--texto);
+}
+
+.contacto__icono:hover .contacto__circulo {
+  transform: translateY(-5px);
+  background: var(--boton);
+  border-color: var(--boton);
+  color: #fff;
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--boton) 40%, transparent);
+}
+
+.contacto__email {
+  display: inline-block;
+  margin-top: 2rem;
+  font-weight: 600;
+  color: var(--acento);
+}
+
+.contacto__email:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* --- Móvil --- */
+@media (max-width: 760px) {
+  .zigzag::before {
+    left: 8px;
+  }
+
+  .zigzag__item,
+  .zigzag__item--der,
+  .zigzag__item--izq {
+    justify-content: flex-start;
+    padding-left: 2.2rem;
+  }
+
+  .zigzag__tarjeta {
+    width: 100%;
+  }
+
+  .zigzag__punto {
+    left: 8px;
+  }
+
+  .zigzag__item--izq .zigzag__tarjeta::before {
+    right: auto;
+    left: -7px;
+    border: 1px solid var(--borde);
+    border-right: none;
+    border-top: none;
+  }
+
+  .proyecto__portada {
+    margin: -1.5rem -1.5rem 0.4rem;
+  }
+
+  .proyecto__portada img {
+    aspect-ratio: 2 / 1;
+  }
+
+  .contacto__iconos {
+    gap: 1.1rem;
+  }
+
+  .contacto__circulo {
+    width: 54px;
+    height: 54px;
+  }
+}

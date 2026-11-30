@@ -1,5 +1,6 @@
 import Seccion from './Seccion.jsx'
 import Revelar from './Revelar.jsx'
+import Tecnologia from './Tecnologia.jsx'
 import { useIdioma } from '../idioma.jsx'
 
 export default function Habilidades() {
@@ -15,7 +16,7 @@ export default function Habilidades() {
             <ul className="chips">
               {g.items.map((item) => (
                 <li key={item} className="chip">
-                  {item}
+                  <Tecnologia nombre={item} />
                 </li>
               ))}
             </ul>

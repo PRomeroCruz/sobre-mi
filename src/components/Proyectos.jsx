@@ -3,6 +3,7 @@ import Revelar from './Revelar.jsx'
 import Contador from './Contador.jsx'
 import Diagrama from './Diagrama.jsx'
 import Galeria from './Galeria.jsx'
+import Tecnologia from './Tecnologia.jsx'
 import { useIdioma } from '../idioma.jsx'
 import { IconoGithub, IconoEnlace } from './Iconos.jsx'
 
@@ -20,6 +21,23 @@ export default function Proyectos() {
             retraso={n * 150}
             className={`tarjeta tarjeta--interactiva proyecto ${pr.destacado ? 'proyecto--destacado' : ''}`}
           >
+            {/* Imagen de portada del proyecto */}
+            {pr.portada && (
+              <a
+                className="proyecto__portada"
+                href={pr.demo || pr.repo || undefined}
+                target="_blank"
+                rel="noreferrer"
+                tabIndex={pr.demo || pr.repo ? undefined : -1}
+                aria-label={pr.titulo}
+              >
+                <span className="galeria__navegador" aria-hidden="true">
+                  <i /><i /><i />
+                </span>
+                <img src={pr.portada} alt="" loading="lazy" />
+              </a>
+            )}
+
             <p className="proyecto__contexto">{pr.contexto}</p>
             <h3>{pr.titulo}</h3>
             <p className="proyecto__descripcion">{pr.descripcion}</p>
@@ -65,7 +83,7 @@ export default function Proyectos() {
             <ul className="chips">
               {pr.tecnologias.map((tec) => (
                 <li key={tec} className="chip chip--pequeno">
-                  {tec}
+                  <Tecnologia nombre={tec} />
                 </li>
               ))}
             </ul>

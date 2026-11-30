@@ -41,10 +41,12 @@ export const textos = {
     },
     hero: {
       disponible: 'Disponible para incorporación inmediata',
+      saludo: 'Hola, soy',
       puesto: 'Desarrollador Web Junior · Full Stack',
       especialidad: 'React · Next.js · Node.js · Firebase',
+      stack: ['React', 'Next.js', 'Node.js', 'Firebase'],
       resumen:
-        'Técnico Superior en Desarrollo de Aplicaciones Web. En mis prácticas en EDUCA360, S.L. formé parte del equipo que desarrolló un portal clínico con React, Next.js y Firebase, con especial cuidado en la seguridad, la protección de datos y las pruebas automáticas.',
+        'Técnico Superior en DAW. Desarrollo aplicaciones web completas con especial cuidado en la seguridad, la protección de datos y las pruebas automáticas.',
       contactar: 'Contactar',
       descargarCv: 'Descargar CV',
       foto: 'Foto de Pablo Romero Cruz',
@@ -177,6 +179,7 @@ export const textos = {
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
           repo: 'https://github.com/PRomeroCruz/Educa360',
+          portada: '/proyecto/panel-admin.jpg',
           demo: '',
           destacado: true,
         },
@@ -187,7 +190,8 @@ export const textos = {
             'Esta web: una sola página en React, bilingüe (español e inglés), adaptada a móvil, con modo claro y oscuro, animaciones y despliegue continuo en Vercel desde GitHub.',
           tecnologias: ['React', 'Vite', 'CSS', 'Vercel'],
           repo: 'https://github.com/PRomeroCruz/sobre-mi',
-          demo: '',
+          demo: 'https://pablo-romero.vercel.app',
+          portada: '/proyecto/portfolio.jpg',
           destacado: false,
         },
       ],
@@ -230,6 +234,7 @@ export const textos = {
     contacto: {
       antetitulo: 'Contacto',
       titulo: 'Disponible para nuevas oportunidades',
+      telefono: 'Teléfono',
       texto:
         'Busco mi primer puesto como desarrollador web, con incorporación inmediata, en la provincia de Jaén o en remoto. Para cualquier oferta o consulta, puede contactarme por email o a través de LinkedIn.',
     },
@@ -257,10 +262,12 @@ export const textos = {
     },
     hero: {
       disponible: 'Available to start immediately',
+      saludo: "Hi, I'm",
       puesto: 'Junior Web Developer · Full Stack',
       especialidad: 'React · Next.js · Node.js · Firebase',
+      stack: ['React', 'Next.js', 'Node.js', 'Firebase'],
       resumen:
-        'Higher Technician in Web Application Development. During my internship at EDUCA360, S.L. I was part of the team that built a clinical portal with React, Next.js and Firebase, with a strong focus on security, data protection and automated testing.',
+        'Web Application Development graduate. I build complete web applications with a strong focus on security, data protection and automated testing.',
       contactar: 'Get in touch',
       descargarCv: 'Download CV',
       foto: 'Photo of Pablo Romero Cruz',
@@ -393,6 +400,7 @@ export const textos = {
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
           repo: 'https://github.com/PRomeroCruz/Educa360',
+          portada: '/proyecto/panel-admin.jpg',
           demo: '',
           destacado: true,
         },
@@ -403,7 +411,8 @@ export const textos = {
             'This website: a single-page React app, bilingual (Spanish and English), responsive, with light and dark mode, animations and continuous deployment to Vercel from GitHub.',
           tecnologias: ['React', 'Vite', 'CSS', 'Vercel'],
           repo: 'https://github.com/PRomeroCruz/sobre-mi',
-          demo: '',
+          demo: 'https://pablo-romero.vercel.app',
+          portada: '/proyecto/portfolio.jpg',
           destacado: false,
         },
       ],
@@ -446,6 +455,7 @@ export const textos = {
     contacto: {
       antetitulo: 'Contact',
       titulo: 'Open to new opportunities',
+      telefono: 'Phone',
       texto:
         'I am looking for my first web developer position and can start immediately, in the Jaén area or remotely. For any opportunity or enquiry, please contact me by email or via LinkedIn.',
     },

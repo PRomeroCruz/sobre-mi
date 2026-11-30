@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useIdioma } from '../idioma.jsx'
 import { datos } from '../data.js'
 import { IconoDescarga, IconoMail, IconoGithub, IconoLinkedin } from './Iconos.jsx'
+import Tecnologia from './Tecnologia.jsx'
 
 // style={{ '--i': n }} marca el orden en que aparece cada elemento al cargar
 export default function Hero() {
@@ -23,11 +24,18 @@ export default function Hero() {
               <span className="insignia__punto" aria-hidden="true" />
               {t.hero.disponible}
             </p>
-            <h1 className="entrada" style={{ '--i': 1 }}>{datos.nombreCorto}</h1>
-            <p className="hero__puesto entrada" style={{ '--i': 2 }}>
-              <span className="texto-degradado">{t.hero.puesto}</span>
-            </p>
-            <p className="hero__especialidad entrada" style={{ '--i': 3 }}>{t.hero.especialidad}</p>
+            <p className="hero__saludo entrada" style={{ '--i': 1 }}>{t.hero.saludo}</p>
+            <h1 className="entrada" style={{ '--i': 1 }}>
+              <span className="texto-degradado">{datos.nombreCorto}</span>
+            </h1>
+            <p className="hero__puesto entrada" style={{ '--i': 2 }}>{t.hero.puesto}</p>
+            <ul className="hero__stack entrada" style={{ '--i': 3 }} aria-label={t.hero.especialidad}>
+              {t.hero.stack.map((tec) => (
+                <li key={tec}>
+                  <Tecnologia nombre={tec} />
+                </li>
+              ))}
+            </ul>
             <p className="hero__resumen entrada" style={{ '--i': 4 }}>{t.hero.resumen}</p>
 
             <div className="hero__botones entrada" style={{ '--i': 5 }}>
