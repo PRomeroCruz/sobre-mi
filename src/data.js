@@ -1,0 +1,435 @@
+// ============================================================
+//  TODOS LOS TEXTOS DE LA WEB ESTÁN AQUÍ, EN ESPAÑOL (es) E INGLÉS (en).
+//  Para cambiar algo, edita este archivo. Si cambias un texto en
+//  español, cambia también su versión en inglés.
+//  Cualquier campo que dejes vacío ('') no se muestra en la web.
+// ============================================================
+
+// Datos que no cambian con el idioma
+export const datos = {
+  nombre: 'Pablo Andrés Romero Cruz',
+  nombreCorto: 'Pablo Romero Cruz',
+  iniciales: 'PR',
+  email: 'parocruz18@gmail.com',
+  // Teléfono oculto para evitar spam. Si quieres mostrarlo: telefono: '685 911 297'
+  telefono: '',
+  linkedin: 'https://www.linkedin.com/in/pablo-romero-cruz-708b95419',
+  github: 'https://github.com/PRomeroCruz',
+  // Pon tu foto en la carpeta /public con este nombre
+  foto: '/foto.jpg',
+  // Pon tus CV en PDF en la carpeta /public con estos nombres
+  // (si no tienes CV en inglés, pon el mismo archivo en los dos)
+  cv: { es: '/cv-pablo-romero.pdf', en: '/cv-pablo-romero-en.pdf' },
+}
+
+export const textos = {
+  // ============================================================ ESPAÑOL
+  es: {
+    meta: {
+      titulo: 'Pablo Romero Cruz | Desarrollador Web Full Stack',
+    },
+    nav: {
+      sobreMi: 'Perfil',
+      habilidades: 'Habilidades',
+      proyectos: 'Proyectos',
+      trayectoria: 'Trayectoria',
+      contacto: 'Contacto',
+      temaClaro: 'Cambiar a modo claro',
+      temaOscuro: 'Cambiar a modo oscuro',
+      idioma: 'Cambiar idioma',
+      menu: 'Abrir menú',
+    },
+    hero: {
+      disponible: 'Disponible para incorporación inmediata',
+      puesto: 'Desarrollador Web Junior · Full Stack',
+      especialidad: 'React · Next.js · Node.js · Firebase',
+      resumen:
+        'Técnico Superior en Desarrollo de Aplicaciones Web. En mis prácticas en EDUCA360, S.L. formé parte del equipo que desarrolló un portal clínico con React, Next.js y Firebase, con especial cuidado en la seguridad, la protección de datos y las pruebas automáticas.',
+      contactar: 'Contactar',
+      descargarCv: 'Descargar CV',
+      foto: 'Foto de Pablo Romero Cruz',
+    },
+    datosClave: [
+      { valor: 'C.F.G.S. DAW', etiqueta: 'Titulación' },
+      { valor: 'EDUCA360, S.L.', etiqueta: 'Prácticas en empresa' },
+      { valor: 'Inglés B1', etiqueta: 'Idiomas' },
+      { valor: 'Linares · Remoto', etiqueta: 'Ubicación' },
+    ],
+    sobreMi: {
+      antetitulo: 'Perfil',
+      titulo: 'Sobre mí',
+      parrafos: [
+        'Soy Técnico Superior en Desarrollo de Aplicaciones Web y me interesa sobre todo el desarrollo full stack con JavaScript: interfaces en React y Next.js, y la parte de servidor, datos y seguridad que hay detrás.',
+        'En mis prácticas aprendí a trabajar como en un equipo real: por sprints, con control de versiones en Git, pruebas automáticas e integración continua. Me gusta entregar funcionalidades completas y bien probadas.',
+        'Vengo de trabajar de cara al público, lo que me ha dado responsabilidad y capacidad para trabajar bajo presión. Busco mi primer puesto como desarrollador web, con incorporación inmediata.',
+      ],
+      datos: [
+        {
+          titulo: 'Idiomas',
+          filas: [
+            { clave: 'Español', valor: 'Nativo' },
+            { clave: 'Inglés', valor: 'B1 (certificado)' },
+          ],
+        },
+        {
+          titulo: 'Otros datos',
+          filas: [
+            { clave: 'Disponibilidad', valor: 'Inmediata' },
+            { clave: 'Modalidad', valor: 'Presencial o remoto' },
+            { clave: 'Carnet de conducir', valor: 'B y A2' },
+          ],
+        },
+      ],
+    },
+    habilidades: {
+      antetitulo: 'Habilidades',
+      titulo: 'Conocimientos técnicos',
+      grupos: [
+        {
+          grupo: 'Frontend',
+          items: ['JavaScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Diseño responsive'],
+        },
+        {
+          grupo: 'Backend y datos',
+          items: ['Node.js', 'API REST', 'Firebase Authentication', 'Firestore', 'Validación con Zod'],
+        },
+        {
+          grupo: 'Seguridad y pruebas',
+          items: ['Control de roles', 'Verificación en dos pasos', 'RGPD', 'Vitest', 'Playwright'],
+        },
+        {
+          grupo: 'Herramientas',
+          items: ['Git', 'GitHub', 'GitHub Actions', 'Firebase Emulator Suite', 'Vercel', 'Visual Studio Code'],
+        },
+      ],
+    },
+    proyectos: {
+      antetitulo: 'Proyectos',
+      titulo: 'Trabajo destacado',
+      codigo: 'Código',
+      demo: 'Ver demo',
+      lista: [
+        {
+          titulo: 'Educa360 · Portal de consultas médicas',
+          contexto: 'EDUCA360, S.L. · Prácticas FCT · Sep – Nov 2026',
+          descripcion:
+            'Portal clínico para 6 perfiles de usuario, desarrollado en un equipo de 7 personas trabajando por sprints.',
+          metricas: [
+            { valor: '7', texto: 'personas en el equipo' },
+            { valor: '6', texto: 'perfiles de usuario' },
+            { valor: '23', texto: 'pruebas unitarias' },
+            { valor: '27', texto: 'pruebas de reglas de seguridad' },
+          ],
+          bloques: [
+            {
+              titulo: 'Mis tareas',
+              texto:
+                'Plantillas de disponibilidad y cálculo de huecos con bloqueos y festivos, ficha del profesional, historia clínica (diagnósticos, firma y adendas), publicación de resultados y gestión de usuarios y roles.',
+            },
+            {
+              titulo: 'Seguridad',
+              texto:
+                'Permisos validados en el servidor y en las reglas de Firestore, verificación en dos pasos (TOTP) con códigos de respaldo y límite de intentos contra ataques de fuerza bruta.',
+            },
+            {
+              titulo: 'Protección de datos (RGPD)',
+              texto:
+                'Auditoría de accesos que el paciente puede consultar, datos enmascarados para el alumnado y exportación de la historia clínica en PDF y JSON.',
+            },
+            {
+              titulo: 'Calidad',
+              texto:
+                '23 pruebas unitarias, 27 pruebas de reglas de seguridad y pruebas de extremo a extremo con Playwright, con integración continua en GitHub Actions.',
+            },
+          ],
+          diagramas: [
+            {
+              titulo: 'Cómo se protege cada acceso',
+              pasos: [
+                { titulo: 'Inicio de sesión', detalle: 'Firebase Auth + verificación en dos pasos (TOTP)' },
+                { titulo: 'Servidor Next.js', detalle: 'Permisos por rol y validación con Zod' },
+                { titulo: 'Firestore', detalle: 'Reglas de seguridad por perfil' },
+                { titulo: 'Auditoría', detalle: 'Registro de accesos consultable por el paciente' },
+              ],
+            },
+            {
+              titulo: 'Cadena de calidad',
+              pasos: [
+                { titulo: 'Commit', detalle: 'Git y GitHub' },
+                { titulo: 'GitHub Actions', detalle: 'Integración continua' },
+                { titulo: 'Vitest', detalle: '23 pruebas unitarias' },
+                { titulo: 'Reglas', detalle: '27 pruebas de seguridad' },
+                { titulo: 'Playwright', detalle: 'Pruebas de extremo a extremo' },
+              ],
+            },
+          ],
+          tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
+          // Sin enlace: el código de Educa360 no está publicado
+          repo: '',
+          demo: '',
+          destacado: true,
+        },
+        {
+          titulo: 'Portfolio personal',
+          contexto: 'Proyecto personal · 2026',
+          descripcion:
+            'Esta web: una sola página en React, bilingüe (español e inglés), adaptada a móvil, con modo claro y oscuro, animaciones y despliegue continuo en Vercel desde GitHub.',
+          tecnologias: ['React', 'Vite', 'CSS', 'Vercel'],
+          repo: 'https://github.com/PRomeroCruz/sobre-mi',
+          demo: '',
+          destacado: false,
+        },
+      ],
+    },
+    trayectoria: {
+      antetitulo: 'Trayectoria',
+      titulo: 'Experiencia y formación',
+      experienciaTitulo: 'Experiencia',
+      formacionTitulo: 'Formación',
+      experiencia: [
+        {
+          titulo: 'Desarrollador web en prácticas (FCT)',
+          lugar: 'EDUCA360, S.L. · Proyecto Educa360',
+          fecha: 'Sep 2026 – Nov 2026',
+          texto: 'Portal clínico con React, Next.js y Firebase en un equipo de 7 personas. Detalle en Proyectos.',
+        },
+        {
+          titulo: 'Repartidor y atención al cliente',
+          lugar: 'Telepizza · Linares',
+          fecha: 'Ene 2025 – Jun 2026',
+          texto: 'Atención al público, pedidos y cobros; reparto puntual en horas punta.',
+        },
+      ],
+      formacion: [
+        {
+          titulo: 'C.F.G.S. Desarrollo de Aplicaciones Web (DAW)',
+          lugar: 'IES Oretania (Linares) · Davante MEDAC (Jaén)',
+          fecha: '2023 – 2026',
+          texto: 'Título de Técnico Superior en Desarrollo de Aplicaciones Web.',
+        },
+        {
+          titulo: 'Bachillerato de Ciencias y Tecnología',
+          lugar: 'Colegio La Presentación · Linares',
+          // ⚠️ Pon aquí los años, por ejemplo: '2019 – 2021'
+          fecha: '',
+          texto: '',
+        },
+      ],
+    },
+    contacto: {
+      antetitulo: 'Contacto',
+      titulo: 'Disponible para nuevas oportunidades',
+      texto:
+        'Busco mi primer puesto como desarrollador web, con incorporación inmediata, en la provincia de Jaén o en remoto. Para cualquier oferta o consulta, puede contactarme por email o a través de LinkedIn.',
+    },
+    pie: 'Desarrollado con React y desplegado en Vercel.',
+    pieNavegacion: 'Navegación',
+    pieContacto: 'Contacto',
+    volverArriba: 'Volver arriba',
+  },
+
+  // ============================================================ ENGLISH
+  en: {
+    meta: {
+      titulo: 'Pablo Romero Cruz | Full Stack Web Developer',
+    },
+    nav: {
+      sobreMi: 'Profile',
+      habilidades: 'Skills',
+      proyectos: 'Projects',
+      trayectoria: 'Background',
+      contacto: 'Contact',
+      temaClaro: 'Switch to light mode',
+      temaOscuro: 'Switch to dark mode',
+      idioma: 'Change language',
+      menu: 'Open menu',
+    },
+    hero: {
+      disponible: 'Available to start immediately',
+      puesto: 'Junior Web Developer · Full Stack',
+      especialidad: 'React · Next.js · Node.js · Firebase',
+      resumen:
+        'Higher Technician in Web Application Development. During my internship at EDUCA360, S.L. I was part of the team that built a clinical portal with React, Next.js and Firebase, with a strong focus on security, data protection and automated testing.',
+      contactar: 'Get in touch',
+      descargarCv: 'Download CV',
+      foto: 'Photo of Pablo Romero Cruz',
+    },
+    datosClave: [
+      { valor: 'Web Dev. Diploma', etiqueta: 'Qualification' },
+      { valor: 'EDUCA360, S.L.', etiqueta: 'Internship' },
+      { valor: 'English B1', etiqueta: 'Languages' },
+      { valor: 'Linares · Remote', etiqueta: 'Location' },
+    ],
+    sobreMi: {
+      antetitulo: 'Profile',
+      titulo: 'About me',
+      parrafos: [
+        'I hold a Higher Technician Diploma in Web Application Development and I am mainly interested in full stack development with JavaScript: interfaces with React and Next.js, and the server, data and security layers behind them.',
+        'During my internship I learned to work as part of a real team: in sprints, with Git version control, automated testing and continuous integration. I enjoy delivering complete, well-tested features.',
+        'My background in customer-facing roles has given me a sense of responsibility and the ability to work under pressure. I am looking for my first web developer position and can start immediately.',
+      ],
+      datos: [
+        {
+          titulo: 'Languages',
+          filas: [
+            { clave: 'Spanish', valor: 'Native' },
+            { clave: 'English', valor: 'B1 (certified)' },
+          ],
+        },
+        {
+          titulo: 'Other details',
+          filas: [
+            { clave: 'Availability', valor: 'Immediate' },
+            { clave: 'Work mode', valor: 'On-site or remote' },
+            { clave: 'Driving licence', valor: 'B and A2' },
+          ],
+        },
+      ],
+    },
+    habilidades: {
+      antetitulo: 'Skills',
+      titulo: 'Technical skills',
+      grupos: [
+        {
+          grupo: 'Frontend',
+          items: ['JavaScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Responsive design'],
+        },
+        {
+          grupo: 'Backend & data',
+          items: ['Node.js', 'REST APIs', 'Firebase Authentication', 'Firestore', 'Validation with Zod'],
+        },
+        {
+          grupo: 'Security & testing',
+          items: ['Role-based access control', 'Two-factor authentication', 'GDPR', 'Vitest', 'Playwright'],
+        },
+        {
+          grupo: 'Tools',
+          items: ['Git', 'GitHub', 'GitHub Actions', 'Firebase Emulator Suite', 'Vercel', 'Visual Studio Code'],
+        },
+      ],
+    },
+    proyectos: {
+      antetitulo: 'Projects',
+      titulo: 'Selected work',
+      codigo: 'Code',
+      demo: 'Live demo',
+      lista: [
+        {
+          titulo: 'Educa360 · Medical appointments portal',
+          contexto: 'EDUCA360, S.L. · Internship · Sep – Nov 2026',
+          descripcion:
+            'Clinical portal for 6 user roles, built by a 7-person team working in sprints.',
+          metricas: [
+            { valor: '7', texto: 'team members' },
+            { valor: '6', texto: 'user roles' },
+            { valor: '23', texto: 'unit tests' },
+            { valor: '27', texto: 'security rules tests' },
+          ],
+          bloques: [
+            {
+              titulo: 'My tasks',
+              texto:
+                'Availability templates and slot calculation with blocked periods and public holidays, practitioner profile, health records (diagnoses, signatures and addenda), results publishing, and user and role management.',
+            },
+            {
+              titulo: 'Security',
+              texto:
+                'Permissions enforced on the server and in Firestore security rules, two-factor authentication (TOTP) with backup codes, and rate limiting against brute-force attacks.',
+            },
+            {
+              titulo: 'Data protection (GDPR)',
+              texto:
+                'Access audit log that patients can review, masked data for student users, and health record export to PDF and JSON.',
+            },
+            {
+              titulo: 'Quality',
+              texto:
+                '23 unit tests, 27 security rules tests and end-to-end tests with Playwright, with continuous integration on GitHub Actions.',
+            },
+          ],
+          diagramas: [
+            {
+              titulo: 'How every access is protected',
+              pasos: [
+                { titulo: 'Sign-in', detalle: 'Firebase Auth + two-factor authentication (TOTP)' },
+                { titulo: 'Next.js server', detalle: 'Role-based permissions and Zod validation' },
+                { titulo: 'Firestore', detalle: 'Security rules per user role' },
+                { titulo: 'Audit log', detalle: 'Access history patients can review' },
+              ],
+            },
+            {
+              titulo: 'Quality pipeline',
+              pasos: [
+                { titulo: 'Commit', detalle: 'Git and GitHub' },
+                { titulo: 'GitHub Actions', detalle: 'Continuous integration' },
+                { titulo: 'Vitest', detalle: '23 unit tests' },
+                { titulo: 'Rules', detalle: '27 security tests' },
+                { titulo: 'Playwright', detalle: 'End-to-end tests' },
+              ],
+            },
+          ],
+          tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
+          // Sin enlace: el código de Educa360 no está publicado
+          repo: '',
+          demo: '',
+          destacado: true,
+        },
+        {
+          titulo: 'Personal portfolio',
+          contexto: 'Personal project · 2026',
+          descripcion:
+            'This website: a single-page React app, bilingual (Spanish and English), responsive, with light and dark mode, animations and continuous deployment to Vercel from GitHub.',
+          tecnologias: ['React', 'Vite', 'CSS', 'Vercel'],
+          repo: 'https://github.com/PRomeroCruz/sobre-mi',
+          demo: '',
+          destacado: false,
+        },
+      ],
+    },
+    trayectoria: {
+      antetitulo: 'Background',
+      titulo: 'Experience & education',
+      experienciaTitulo: 'Experience',
+      formacionTitulo: 'Education',
+      experiencia: [
+        {
+          titulo: 'Web Developer Intern',
+          lugar: 'EDUCA360, S.L. · Educa360 project',
+          fecha: 'Sep 2026 – Nov 2026',
+          texto: 'Clinical portal with React, Next.js and Firebase in a 7-person team. Details under Projects.',
+        },
+        {
+          titulo: 'Delivery driver & customer service',
+          lugar: 'Telepizza · Linares',
+          fecha: 'Jan 2025 – Jun 2026',
+          texto: 'Customer service, orders and payments; on-time delivery during peak hours.',
+        },
+      ],
+      formacion: [
+        {
+          titulo: 'Higher Technician Diploma in Web Application Development',
+          lugar: 'IES Oretania (Linares) · Davante MEDAC (Jaén)',
+          fecha: '2023 – 2026',
+          texto: 'Spanish two-year higher vocational qualification (C.F.G.S. DAW).',
+        },
+        {
+          titulo: 'Bachillerato in Science and Technology',
+          lugar: 'Colegio La Presentación · Linares',
+          // ⚠️ Pon aquí los mismos años que en español
+          fecha: '',
+          texto: 'Spanish upper secondary education.',
+        },
+      ],
+    },
+    contacto: {
+      antetitulo: 'Contact',
+      titulo: 'Open to new opportunities',
+      texto:
+        'I am looking for my first web developer position and can start immediately, in the Jaén area or remotely. For any opportunity or enquiry, please contact me by email or via LinkedIn.',
+    },
+    pie: 'Built with React and deployed on Vercel.',
+    pieNavegacion: 'Navigation',
+    pieContacto: 'Contact',
+    volverArriba: 'Back to top',
+  },
+}

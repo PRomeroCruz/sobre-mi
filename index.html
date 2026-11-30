@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pablo Romero Cruz | Desarrollador Web Full Stack</title>
+    <meta name="description" content="Portfolio de Pablo Andrés Romero Cruz, desarrollador web junior full stack (Técnico Superior en DAW) en Linares, Jaén. React, Next.js, Node.js y Firebase. Disponible para incorporación inmediata." />
+    <meta name="author" content="Pablo Andrés Romero Cruz" />
+    <meta name="theme-color" content="#0b1120" />
+
+    <!--
+      ⚠️ URL DE TU WEB: cuando la publiques en Vercel, cambia
+      https://pablo-romero.vercel.app por tu URL real en las 3 líneas
+      donde aparece (canonical, og:url y og:image).
+    -->
+    <link rel="canonical" href="https://pablo-romero.vercel.app/" />
+
+    <!-- Vista previa al compartir el enlace (LinkedIn, WhatsApp, X...) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pablo-romero.vercel.app/" />
+    <meta property="og:title" content="Pablo Romero Cruz | Desarrollador Web Full Stack" />
+    <meta property="og:description" content="Desarrollador web junior full stack. React, Next.js, Node.js y Firebase. Disponible para incorporación inmediata." />
+    <meta property="og:image" content="https://pablo-romero.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Datos estructurados para Google -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Pablo Andrés Romero Cruz",
+        "jobTitle": "Desarrollador Web Junior Full Stack",
+        "address": { "@type": "PostalAddress", "addressLocality": "Linares", "addressRegion": "Jaén", "addressCountry": "ES" },
+        "email": "mailto:parocruz18@gmail.com",
+        "knowsAbout": ["JavaScript", "React", "Next.js", "Node.js", "Firebase", "Firestore", "Playwright", "Vitest"],
+        "sameAs": ["https://www.linkedin.com/in/pablo-romero-cruz-708b95419", "https://github.com/PRomeroCruz"]
+      }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/foto.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      // Aplica el tema guardado antes de pintar la página (evita parpadeo)
+      try {
+        var t = localStorage.getItem('tema') ||
+          (matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'oscuro');
+        document.documentElement.dataset.tema = t;
+      } catch (e) { document.documentElement.dataset.tema = 'oscuro'; }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
