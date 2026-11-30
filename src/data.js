@@ -1,24 +1,12 @@
-// ============================================================
-//  TODOS LOS TEXTOS DE LA WEB ESTÁN AQUÍ, EN ESPAÑOL (es) E INGLÉS (en).
-//  Para cambiar algo, edita este archivo. Si cambias un texto en
-//  español, cambia también su versión en inglés.
-//  Cualquier campo que dejes vacío ('') no se muestra en la web.
-// ============================================================
-
-// Datos que no cambian con el idioma
 export const datos = {
   nombre: 'Pablo Andrés Romero Cruz',
   nombreCorto: 'Pablo Romero Cruz',
   iniciales: 'PR',
   email: 'parocruz18@gmail.com',
-  // Teléfono oculto para evitar spam. Si quieres mostrarlo: telefono: '685 911 297'
   telefono: '',
   linkedin: 'https://www.linkedin.com/in/pablo-romero-cruz-708b95419',
   github: 'https://github.com/PRomeroCruz',
-  // Pon tu foto en la carpeta /public con este nombre
   foto: '/foto.jpg',
-  // Pon tus CV en PDF en la carpeta /public con estos nombres
-  // (si no tienes CV en inglés, pon el mismo archivo en los dos)
   cv: { es: '/cv-pablo-romero.pdf', en: '/cv-pablo-romero-en.pdf' },
 }
 
@@ -164,7 +152,6 @@ export const textos = {
             },
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
-          // Sin enlace: el código de Educa360 no está publicado
           repo: '',
           demo: '',
           destacado: true,
@@ -210,8 +197,7 @@ export const textos = {
         {
           titulo: 'Bachillerato de Ciencias y Tecnología',
           lugar: 'Colegio La Presentación · Linares',
-          // ⚠️ Pon aquí los años, por ejemplo: '2019 – 2021'
-          fecha: '',
+          fecha: '2019 – 2021',
           texto: '',
         },
       ],
@@ -369,7 +355,6 @@ export const textos = {
             },
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
-          // Sin enlace: el código de Educa360 no está publicado
           repo: '',
           demo: '',
           destacado: true,
@@ -415,8 +400,7 @@ export const textos = {
         {
           titulo: 'Bachillerato in Science and Technology',
           lugar: 'Colegio La Presentación · Linares',
-          // ⚠️ Pon aquí los mismos años que en español
-          fecha: '',
+          fecha: '2019 – 2021',
           texto: 'Spanish upper secondary education.',
         },
       ],

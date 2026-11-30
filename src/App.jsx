@@ -9,7 +9,6 @@ import Trayectoria from './components/Trayectoria.jsx'
 import Contacto from './components/Contacto.jsx'
 import Pie from './components/Pie.jsx'
 
-// Brillo que sigue al ratón dentro de las tarjetas
 function useBrilloTarjetas() {
   useEffect(() => {
     const alMover = (e) => {
@@ -24,7 +23,6 @@ function useBrilloTarjetas() {
   }, [])
 }
 
-// Enlace para usuarios de teclado (solo visible al pulsar Tab)
 function SaltarContenido() {
   const { idioma } = useIdioma()
   return (

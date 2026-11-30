@@ -1,4 +1,3 @@
-// Iconos SVG sencillos (sin librerías externas)
 const base = {
   width: 20,
   height: 20,

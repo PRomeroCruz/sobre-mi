@@ -10,7 +10,6 @@ function idiomaInicial() {
   } catch (e) {
     /* sin acceso a localStorage */
   }
-  // Si el navegador no está en español, empieza en inglés
   return navigator.language?.toLowerCase().startsWith('es') ? 'es' : 'en'
 }
 
@@ -34,5 +33,4 @@ export function IdiomaProvider({ children }) {
   )
 }
 
-// Uso en cualquier componente: const { t, idioma, setIdioma } = useIdioma()
 export const useIdioma = () => useContext(IdiomaContext)

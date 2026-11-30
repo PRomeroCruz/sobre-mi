@@ -23,7 +23,6 @@ export default function Proyectos() {
             <h3>{pr.titulo}</h3>
             <p className="proyecto__descripcion">{pr.descripcion}</p>
 
-            {/* Cifras clave del proyecto */}
             {pr.metricas && (
               <dl className="metricas">
                 {pr.metricas.map((m, i) => (
@@ -37,7 +36,6 @@ export default function Proyectos() {
               </dl>
             )}
 
-            {/* Detalle por apartados */}
             {pr.bloques && (
               <div className="proyecto__bloques">
                 {pr.bloques.map((b, i) => (
@@ -49,7 +47,6 @@ export default function Proyectos() {
               </div>
             )}
 
-            {/* Diagramas de arquitectura y calidad */}
             {pr.diagramas && (
               <div className="proyecto__diagramas">
                 {pr.diagramas.map((d, i) => (

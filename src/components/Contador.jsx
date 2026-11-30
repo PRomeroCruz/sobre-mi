@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 
-// Número que cuenta desde 0 hasta su valor cuando aparece en pantalla
 export default function Contador({ valor, duracion = 1400 }) {
   const final = parseInt(valor, 10)
   const ref = useRef(null)
