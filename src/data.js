@@ -108,7 +108,7 @@ export const textos = {
       titulo: 'Trabajo destacado',
       codigo: 'Código',
       demo: 'Ver demo',
-      galeria: { titulo: 'Capturas', ampliar: 'Ampliar', anterior: 'Anterior', siguiente: 'Siguiente', cerrar: 'Cerrar' },
+      galeria: { titulo: 'Capturas · datos ficticios', ampliar: 'Ampliar', anterior: 'Anterior', siguiente: 'Siguiente', cerrar: 'Cerrar' },
       lista: [
         {
           titulo: 'Educa360 · Portal de consultas médicas',
@@ -143,13 +143,15 @@ export const textos = {
                 '23 pruebas unitarias, 27 pruebas de reglas de seguridad y pruebas de extremo a extremo con Playwright, con integración continua en GitHub Actions.',
             },
           ],
-          // 📸 CAPTURAS: guarda las imágenes en public/proyecto/ y descomenta las líneas.
-          // Usa SIEMPRE datos de prueba (nada de pacientes reales).
+          // 📸 Capturas del proyecto (imágenes en public/proyecto/). Todos los datos son ficticios.
           capturas: [
-            // { src: '/proyecto/agenda.png', texto: 'Agenda y disponibilidad del profesional' },
-            // { src: '/proyecto/historia.png', texto: 'Historia clínica con diagnósticos y firma' },
-            // { src: '/proyecto/2fa.png', texto: 'Verificación en dos pasos (TOTP)' },
-            // { src: '/proyecto/auditoria.png', texto: 'Auditoría de accesos para el paciente' },
+            { src: '/proyecto/portada.jpg', texto: 'Portada pública del portal' },
+            { src: '/proyecto/panel-admin.jpg', texto: 'Panel de administración con estadísticas' },
+            { src: '/proyecto/agenda.jpg', texto: 'Agenda semanal del profesional' },
+            { src: '/proyecto/historia.jpg', texto: 'Historia clínica: diagnósticos, firma y adendas' },
+            { src: '/proyecto/2fa.jpg', texto: 'Verificación en dos pasos (TOTP)' },
+            { src: '/proyecto/auditoria.jpg', texto: 'El paciente ve quién ha accedido a sus datos' },
+            { src: '/proyecto/usuarios.jpg', texto: 'Gestión de usuarios y roles' },
           ],
           diagramas: [
             {
@@ -322,7 +324,7 @@ export const textos = {
       titulo: 'Selected work',
       codigo: 'Code',
       demo: 'Live demo',
-      galeria: { titulo: 'Screenshots', ampliar: 'Enlarge', anterior: 'Previous', siguiente: 'Next', cerrar: 'Close' },
+      galeria: { titulo: 'Screenshots · sample data', ampliar: 'Enlarge', anterior: 'Previous', siguiente: 'Next', cerrar: 'Close' },
       lista: [
         {
           titulo: 'Educa360 · Medical appointments portal',
@@ -359,10 +361,13 @@ export const textos = {
           ],
           // Same images as in Spanish, with English captions
           capturas: [
-            // { src: '/proyecto/agenda.png', texto: 'Practitioner schedule and availability' },
-            // { src: '/proyecto/historia.png', texto: 'Health record with diagnoses and signature' },
-            // { src: '/proyecto/2fa.png', texto: 'Two-factor authentication (TOTP)' },
-            // { src: '/proyecto/auditoria.png', texto: 'Access audit log for patients' },
+            { src: '/proyecto/portada.jpg', texto: 'Public landing page' },
+            { src: '/proyecto/panel-admin.jpg', texto: 'Admin dashboard with statistics' },
+            { src: '/proyecto/agenda.jpg', texto: 'Practitioner weekly schedule' },
+            { src: '/proyecto/historia.jpg', texto: 'Health record: diagnoses, signature and addenda' },
+            { src: '/proyecto/2fa.jpg', texto: 'Two-factor authentication (TOTP)' },
+            { src: '/proyecto/auditoria.jpg', texto: 'Patients can see who accessed their data' },
+            { src: '/proyecto/usuarios.jpg', texto: 'User and role management' },
           ],
           diagramas: [
             {
