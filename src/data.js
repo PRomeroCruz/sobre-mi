@@ -225,17 +225,6 @@ export const textos = {
           portada: '/proyecto/ullassa/portada.jpg',
           destacado: false,
         },
-        {
-          titulo: 'Portfolio personal',
-          contexto: 'Proyecto personal · 2026',
-          descripcion:
-            'Esta web: una sola página en React, bilingüe (español e inglés), adaptada a móvil, con modo claro y oscuro, animaciones y despliegue continuo en Vercel desde GitHub.',
-          tecnologias: ['React', 'Vite', 'CSS', 'Vercel'],
-          repo: 'https://github.com/PRomeroCruz/sobre-mi',
-          demo: 'https://pablo-romero.vercel.app',
-          portada: '/proyecto/portfolio.jpg',
-          destacado: false,
-        },
       ],
     },
     trayectoria: {
@@ -486,17 +475,6 @@ export const textos = {
           repo: 'https://github.com/PRomeroCruz/ullassa-travel',
           demo: 'https://ullassa-travel.netlify.app',
           portada: '/proyecto/ullassa/portada.jpg',
-          destacado: false,
-        },
-        {
-          titulo: 'Personal portfolio',
-          contexto: 'Personal project · 2026',
-          descripcion:
-            'This website: a single-page React app, bilingual (Spanish and English), responsive, with light and dark mode, animations and continuous deployment to Vercel from GitHub.',
-          tecnologias: ['React', 'Vite', 'CSS', 'Vercel'],
-          repo: 'https://github.com/PRomeroCruz/sobre-mi',
-          demo: 'https://pablo-romero.vercel.app',
-          portada: '/proyecto/portfolio.jpg',
           destacado: false,
         },
       ],
