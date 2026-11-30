@@ -176,8 +176,7 @@ export const textos = {
             },
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
-          // Sin enlace: el código de Educa360 no está publicado
-          repo: '',
+          repo: 'https://github.com/PRomeroCruz/Educa360',
           demo: '',
           destacado: true,
         },
@@ -393,8 +392,7 @@ export const textos = {
             },
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
-          // Sin enlace: el código de Educa360 no está publicado
-          repo: '',
+          repo: 'https://github.com/PRomeroCruz/Educa360',
           demo: '',
           destacado: true,
         },
