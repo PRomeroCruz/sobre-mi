@@ -1,5 +1,6 @@
 import Revelar from './Revelar.jsx'
 
+// Envoltorio común para todas las secciones
 export default function Seccion({ id, antetitulo, titulo, alterna = false, children }) {
   return (
     <section id={id} className={`seccion ${alterna ? 'seccion--alterna' : ''}`}>

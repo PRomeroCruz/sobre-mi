@@ -28,6 +28,7 @@ export default function Navbar() {
     }
   }, [tema])
 
+  // Borde de la barra y barra de progreso al hacer scroll
   useEffect(() => {
     const alScroll = () => {
       setConBorde(window.scrollY > 10)
@@ -39,6 +40,7 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', alScroll)
   }, [])
 
+  // Marca en el menú la sección que se está viendo
   useEffect(() => {
     const secciones = document.querySelectorAll('main section[id]')
     const observador = new IntersectionObserver(
@@ -77,6 +79,7 @@ export default function Navbar() {
         </ul>
 
         <div className="navbar__acciones">
+          {/* Selector de idioma */}
           <div className="selector-idioma" role="group" aria-label={t.nav.idioma}>
             {['es', 'en'].map((cod) => (
               <button
@@ -91,6 +94,7 @@ export default function Navbar() {
             ))}
           </div>
 
+          {/* Selector de tema */}
           <button
             className="boton-icono"
             onClick={() => setTema(tema === 'oscuro' ? 'claro' : 'oscuro')}

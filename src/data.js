@@ -1,12 +1,24 @@
+// ============================================================
+//  TODOS LOS TEXTOS DE LA WEB ESTÁN AQUÍ, EN ESPAÑOL (es) E INGLÉS (en).
+//  Para cambiar algo, edita este archivo. Si cambias un texto en
+//  español, cambia también su versión en inglés.
+//  Cualquier campo que dejes vacío ('') no se muestra en la web.
+// ============================================================
+
+// Datos que no cambian con el idioma
 export const datos = {
   nombre: 'Pablo Andrés Romero Cruz',
   nombreCorto: 'Pablo Romero Cruz',
   iniciales: 'PR',
   email: 'parocruz18@gmail.com',
+  // Teléfono oculto para evitar spam. Si quieres mostrarlo: telefono: '685 911 297'
   telefono: '',
   linkedin: 'https://www.linkedin.com/in/pablo-romero-cruz-708b95419',
   github: 'https://github.com/PRomeroCruz',
+  // Pon tu foto en la carpeta /public con este nombre
   foto: '/foto.jpg',
+  // Pon tus CV en PDF en la carpeta /public con estos nombres
+  // (si no tienes CV en inglés, pon el mismo archivo en los dos)
   cv: { es: '/cv-pablo-romero.pdf', en: '/cv-pablo-romero-en.pdf' },
 }
 
@@ -96,6 +108,7 @@ export const textos = {
       titulo: 'Trabajo destacado',
       codigo: 'Código',
       demo: 'Ver demo',
+      galeria: { titulo: 'Capturas', ampliar: 'Ampliar', anterior: 'Anterior', siguiente: 'Siguiente', cerrar: 'Cerrar' },
       lista: [
         {
           titulo: 'Educa360 · Portal de consultas médicas',
@@ -130,6 +143,14 @@ export const textos = {
                 '23 pruebas unitarias, 27 pruebas de reglas de seguridad y pruebas de extremo a extremo con Playwright, con integración continua en GitHub Actions.',
             },
           ],
+          // 📸 CAPTURAS: guarda las imágenes en public/proyecto/ y descomenta las líneas.
+          // Usa SIEMPRE datos de prueba (nada de pacientes reales).
+          capturas: [
+            // { src: '/proyecto/agenda.png', texto: 'Agenda y disponibilidad del profesional' },
+            // { src: '/proyecto/historia.png', texto: 'Historia clínica con diagnósticos y firma' },
+            // { src: '/proyecto/2fa.png', texto: 'Verificación en dos pasos (TOTP)' },
+            // { src: '/proyecto/auditoria.png', texto: 'Auditoría de accesos para el paciente' },
+          ],
           diagramas: [
             {
               titulo: 'Cómo se protege cada acceso',
@@ -152,6 +173,7 @@ export const textos = {
             },
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
+          // Sin enlace: el código de Educa360 no está publicado
           repo: '',
           demo: '',
           destacado: true,
@@ -197,7 +219,8 @@ export const textos = {
         {
           titulo: 'Bachillerato de Ciencias y Tecnología',
           lugar: 'Colegio La Presentación · Linares',
-          fecha: '2019 – 2021',
+          // ⚠️ Pon aquí los años, por ejemplo: '2019 – 2021'
+          fecha: '',
           texto: '',
         },
       ],
@@ -299,6 +322,7 @@ export const textos = {
       titulo: 'Selected work',
       codigo: 'Code',
       demo: 'Live demo',
+      galeria: { titulo: 'Screenshots', ampliar: 'Enlarge', anterior: 'Previous', siguiente: 'Next', cerrar: 'Close' },
       lista: [
         {
           titulo: 'Educa360 · Medical appointments portal',
@@ -333,6 +357,13 @@ export const textos = {
                 '23 unit tests, 27 security rules tests and end-to-end tests with Playwright, with continuous integration on GitHub Actions.',
             },
           ],
+          // Same images as in Spanish, with English captions
+          capturas: [
+            // { src: '/proyecto/agenda.png', texto: 'Practitioner schedule and availability' },
+            // { src: '/proyecto/historia.png', texto: 'Health record with diagnoses and signature' },
+            // { src: '/proyecto/2fa.png', texto: 'Two-factor authentication (TOTP)' },
+            // { src: '/proyecto/auditoria.png', texto: 'Access audit log for patients' },
+          ],
           diagramas: [
             {
               titulo: 'How every access is protected',
@@ -355,6 +386,7 @@ export const textos = {
             },
           ],
           tecnologias: ['React', 'Next.js', 'Firebase Auth', 'Firestore', 'Zod', 'Vitest', 'Playwright', 'GitHub Actions'],
+          // Sin enlace: el código de Educa360 no está publicado
           repo: '',
           demo: '',
           destacado: true,
@@ -400,7 +432,8 @@ export const textos = {
         {
           titulo: 'Bachillerato in Science and Technology',
           lugar: 'Colegio La Presentación · Linares',
-          fecha: '2019 – 2021',
+          // ⚠️ Pon aquí los mismos años que en español
+          fecha: '',
           texto: 'Spanish upper secondary education.',
         },
       ],

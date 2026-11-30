@@ -2,6 +2,7 @@ import Seccion from './Seccion.jsx'
 import Revelar from './Revelar.jsx'
 import Contador from './Contador.jsx'
 import Diagrama from './Diagrama.jsx'
+import Galeria from './Galeria.jsx'
 import { useIdioma } from '../idioma.jsx'
 import { IconoGithub, IconoEnlace } from './Iconos.jsx'
 
@@ -23,6 +24,7 @@ export default function Proyectos() {
             <h3>{pr.titulo}</h3>
             <p className="proyecto__descripcion">{pr.descripcion}</p>
 
+            {/* Cifras clave del proyecto */}
             {pr.metricas && (
               <dl className="metricas">
                 {pr.metricas.map((m, i) => (
@@ -36,6 +38,7 @@ export default function Proyectos() {
               </dl>
             )}
 
+            {/* Detalle por apartados */}
             {pr.bloques && (
               <div className="proyecto__bloques">
                 {pr.bloques.map((b, i) => (
@@ -47,6 +50,10 @@ export default function Proyectos() {
               </div>
             )}
 
+            {/* Capturas del proyecto (solo aparece si hay alguna en data.js) */}
+            <Galeria capturas={pr.capturas} textos={p.galeria} />
+
+            {/* Diagramas de arquitectura y calidad */}
             {pr.diagramas && (
               <div className="proyecto__diagramas">
                 {pr.diagramas.map((d, i) => (

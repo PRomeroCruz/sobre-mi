@@ -3,12 +3,14 @@ import { useIdioma } from '../idioma.jsx'
 import { datos } from '../data.js'
 import { IconoDescarga, IconoMail, IconoGithub, IconoLinkedin } from './Iconos.jsx'
 
+// style={{ '--i': n }} marca el orden en que aparece cada elemento al cargar
 export default function Hero() {
   const { t, idioma } = useIdioma()
   const [fotoError, setFotoError] = useState(false)
 
   return (
     <section id="inicio" className="hero">
+      {/* Luces de fondo animadas */}
       <div className="hero__fondo" aria-hidden="true">
         <span className="luz luz--1" />
         <span className="luz luz--2" />

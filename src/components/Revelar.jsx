@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 
+// Hace aparecer su contenido con una animación suave
+// cuando entra en pantalla al hacer scroll.
+// Uso: <Revelar retraso={100}> ... </Revelar>
 export default function Revelar({ as: Etiqueta = 'div', retraso = 0, className = '', children, ...resto }) {
   const ref = useRef(null)
   const [visible, setVisible] = useState(false)

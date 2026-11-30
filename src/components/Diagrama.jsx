@@ -1,5 +1,6 @@
 import Revelar from './Revelar.jsx'
 
+// Diagrama de pasos conectados por flechas animadas
 export default function Diagrama({ titulo, pasos }) {
   return (
     <div className="diagrama">
