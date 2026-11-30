@@ -33,7 +33,7 @@ export default function Galeria({ capturas = [], textos }) {
   return (
     <div className="galeria">
       <h4 className="diagrama__titulo">{textos.titulo}</h4>
-      <ul className="galeria__miniaturas">
+      <ul className={`galeria__miniaturas ${capturas.length % 4 !== 0 && capturas.length % 3 === 0 ? 'galeria__miniaturas--3' : ''}`}>
         {capturas.map((c, i) => (
           <li key={i}>
             <button className="galeria__miniatura" onClick={() => setAbierta(i)} aria-label={`${textos.ampliar}: ${c.texto}`}>

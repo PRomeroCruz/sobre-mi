@@ -7,11 +7,13 @@ const CDN = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/'
 // nombre (en minúsculas) -> [ruta del icono, ¿se invierte en modo oscuro?]
 const LOGOS = {
   javascript: ['javascript/javascript-original.svg'],
+  typescript: ['typescript/typescript-original.svg'],
   react: ['react/react-original.svg'],
   'next.js': ['nextjs/nextjs-original.svg', true],
   html5: ['html5/html5-original.svg'],
   css3: ['css3/css3-original.svg'],
   css: ['css3/css3-original.svg'],
+  'css modules': ['css3/css3-original.svg'],
   'tailwind css': ['tailwindcss/tailwindcss-original.svg'],
   'node.js': ['nodejs/nodejs-original.svg'],
   firebase: ['firebase/firebase-original.svg'],
@@ -25,6 +27,7 @@ const LOGOS = {
   'visual studio code': ['vscode/vscode-original.svg'],
   'vs code': ['vscode/vscode-original.svg'],
   vercel: ['vercel/vercel-original.svg', true],
+  netlify: ['netlify/netlify-original.svg'],
   vite: ['vitejs/vitejs-original.svg'],
   vitest: ['vitest/vitest-original.svg'],
   playwright: ['playwright/playwright-original.svg'],

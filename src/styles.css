@@ -2147,3 +2147,14 @@ img {
     height: 54px;
   }
 }
+
+/* Galerías de 6 capturas: 3 columnas */
+.galeria__miniaturas--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 960px) {
+  .galeria__miniaturas--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

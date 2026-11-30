@@ -69,7 +69,7 @@ export default function Proyectos() {
             )}
 
             {/* Capturas del proyecto (solo aparece si hay alguna en data.js) */}
-            <Galeria capturas={pr.capturas} textos={p.galeria} />
+            <Galeria capturas={pr.capturas} textos={{ ...p.galeria, titulo: pr.tituloCapturas || p.galeria.titulo }} />
 
             {/* Diagramas de arquitectura y calidad */}
             {pr.diagramas && (

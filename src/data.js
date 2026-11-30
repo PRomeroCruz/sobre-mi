@@ -89,7 +89,7 @@ export const textos = {
       grupos: [
         {
           grupo: 'Frontend',
-          items: ['JavaScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Diseño responsive'],
+          items: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'CSS Modules', 'Tailwind CSS', 'Diseño responsive'],
         },
         {
           grupo: 'Backend y datos',
@@ -101,7 +101,7 @@ export const textos = {
         },
         {
           grupo: 'Herramientas',
-          items: ['Git', 'GitHub', 'GitHub Actions', 'Firebase Emulator Suite', 'Vercel', 'Visual Studio Code'],
+          items: ['Git', 'GitHub', 'GitHub Actions', 'Firebase Emulator Suite', 'Vercel', 'Netlify', 'Visual Studio Code'],
         },
       ],
     },
@@ -182,6 +182,48 @@ export const textos = {
           portada: '/proyecto/panel-admin.jpg',
           demo: '',
           destacado: true,
+        },
+        {
+          titulo: 'Ullassa Travel · Web de agencia de viajes',
+          tituloCapturas: 'Capturas de la web publicada',
+          contexto: 'Proyecto para un cliente real · 2026',
+          descripcion:
+            'Nueva web de Ullassa Travel, una agencia de viajes de autor en grupos reducidos. Proyecto hecho de principio a fin por mí: diseño, desarrollo y despliegue, para sustituir su web anterior.',
+          bloques: [
+            {
+              titulo: 'Qué incluye',
+              texto:
+                'Portada con las próximas salidas, una página por viaje con galería, itinerario y tarjeta de reserva, viajes a medida, página sobre la guía, contacto y páginas legales.',
+            },
+            {
+              titulo: 'Formulario de contacto',
+              texto:
+                'Envío de mensajes desde una ruta de API de Next.js con Resend, validación en el servidor y protección antispam, además de botón directo a WhatsApp.',
+            },
+            {
+              titulo: 'SEO y legal',
+              texto:
+                'Mismas URLs que la web anterior para no perder posicionamiento, sitemap y robots generados, Open Graph, datos estructurados en cada viaje y banner de cookies con consentimiento antes de cargar Google Analytics.',
+            },
+            {
+              titulo: 'Diseño y accesibilidad',
+              texto:
+                'Sistema de diseño propio con CSS Modules y variables CSS, pensado primero para móvil, navegable con teclado y respetando la preferencia de reducir movimiento.',
+            },
+          ],
+          capturas: [
+            { src: '/proyecto/ullassa/portada.jpg', texto: 'Portada con carrusel de destinos' },
+            { src: '/proyecto/ullassa/salidas.jpg', texto: 'Próximas salidas en grupo' },
+            { src: '/proyecto/ullassa/viaje.jpg', texto: 'Página de un viaje: cabecera y datos clave' },
+            { src: '/proyecto/ullassa/reserva.jpg', texto: 'Descripción del viaje y tarjeta de reserva' },
+            { src: '/proyecto/ullassa/galeria.jpg', texto: 'Galería de fotos del viaje' },
+            { src: '/proyecto/ullassa/contacto.jpg', texto: 'Contacto con formulario y WhatsApp' },
+          ],
+          tecnologias: ['Next.js', 'React', 'TypeScript', 'CSS Modules', 'Resend', 'Google Analytics', 'Netlify'],
+          repo: 'https://github.com/PRomeroCruz/ullassa-travel',
+          demo: 'https://ullassa-travel.netlify.app',
+          portada: '/proyecto/ullassa/portada.jpg',
+          destacado: false,
         },
         {
           titulo: 'Portfolio personal',
@@ -310,7 +352,7 @@ export const textos = {
       grupos: [
         {
           grupo: 'Frontend',
-          items: ['JavaScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Responsive design'],
+          items: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'CSS Modules', 'Tailwind CSS', 'Responsive design'],
         },
         {
           grupo: 'Backend & data',
@@ -322,7 +364,7 @@ export const textos = {
         },
         {
           grupo: 'Tools',
-          items: ['Git', 'GitHub', 'GitHub Actions', 'Firebase Emulator Suite', 'Vercel', 'Visual Studio Code'],
+          items: ['Git', 'GitHub', 'GitHub Actions', 'Firebase Emulator Suite', 'Vercel', 'Netlify', 'Visual Studio Code'],
         },
       ],
     },
@@ -403,6 +445,48 @@ export const textos = {
           portada: '/proyecto/panel-admin.jpg',
           demo: '',
           destacado: true,
+        },
+        {
+          titulo: 'Ullassa Travel · Travel agency website',
+          tituloCapturas: 'Screenshots of the live site',
+          contexto: 'Real client project · 2026',
+          descripcion:
+            'New website for Ullassa Travel, an agency offering small-group signature trips. I built it end to end, from design and development to deployment, to replace their previous site.',
+          bloques: [
+            {
+              titulo: 'What it includes',
+              texto:
+                'Home page with upcoming departures, a page per trip with gallery, itinerary and booking card, tailor-made trips, a page about the guide, contact and legal pages.',
+            },
+            {
+              titulo: 'Contact form',
+              texto:
+                'Messages sent from a Next.js API route with Resend, server-side validation and spam protection, plus a direct WhatsApp button.',
+            },
+            {
+              titulo: 'SEO & legal',
+              texto:
+                'Same URLs as the old site to keep search rankings, generated sitemap and robots, Open Graph, structured data on every trip and a cookie banner that asks for consent before loading Google Analytics.',
+            },
+            {
+              titulo: 'Design & accessibility',
+              texto:
+                'Custom design system with CSS Modules and CSS variables, mobile-first, keyboard-navigable and respecting the reduced-motion preference.',
+            },
+          ],
+          capturas: [
+            { src: '/proyecto/ullassa/portada.jpg', texto: 'Home page with destination carousel' },
+            { src: '/proyecto/ullassa/salidas.jpg', texto: 'Upcoming group departures' },
+            { src: '/proyecto/ullassa/viaje.jpg', texto: 'Trip page: header and key details' },
+            { src: '/proyecto/ullassa/reserva.jpg', texto: 'Trip description and booking card' },
+            { src: '/proyecto/ullassa/galeria.jpg', texto: 'Trip photo gallery' },
+            { src: '/proyecto/ullassa/contacto.jpg', texto: 'Contact page with form and WhatsApp' },
+          ],
+          tecnologias: ['Next.js', 'React', 'TypeScript', 'CSS Modules', 'Resend', 'Google Analytics', 'Netlify'],
+          repo: 'https://github.com/PRomeroCruz/ullassa-travel',
+          demo: 'https://ullassa-travel.netlify.app',
+          portada: '/proyecto/ullassa/portada.jpg',
+          destacado: false,
         },
         {
           titulo: 'Personal portfolio',
