@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 
 // Galería de capturas con visor a pantalla completa.
 // Se usa desde Proyectos.jsx con las capturas definidas en data.js
-export default function Galeria({ capturas = [], textos }) {
+export default function Galeria({ capturas = [], textos, formato }) {
   const [abierta, setAbierta] = useState(null) // índice de la captura abierta
 
   const cerrar = useCallback(() => setAbierta(null), [])
@@ -33,7 +33,15 @@ export default function Galeria({ capturas = [], textos }) {
   return (
     <div className="galeria">
       <h4 className="diagrama__titulo">{textos.titulo}</h4>
-      <ul className={`galeria__miniaturas ${capturas.length % 4 !== 0 && capturas.length % 3 === 0 ? 'galeria__miniaturas--3' : ''}`}>
+      <ul
+        className={`galeria__miniaturas ${
+          formato === 'movil'
+            ? 'galeria__miniaturas--movil'
+            : capturas.length % 4 !== 0 && capturas.length % 3 === 0
+              ? 'galeria__miniaturas--3'
+              : ''
+        }`}
+      >
         {capturas.map((c, i) => (
           <li key={i}>
             <button className="galeria__miniatura" onClick={() => setAbierta(i)} aria-label={`${textos.ampliar}: ${c.texto}`}>

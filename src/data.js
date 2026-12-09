@@ -43,8 +43,8 @@ export const textos = {
       disponible: 'Disponible para incorporación inmediata',
       saludo: 'Hola, soy',
       puesto: 'Desarrollador Web Junior · Full Stack',
-      especialidad: 'React · Next.js · Node.js · Firebase',
-      stack: ['React', 'Next.js', 'Node.js', 'Firebase'],
+      especialidad: 'React · Next.js · Node.js · PostgreSQL · Firebase',
+      stack: ['React', 'Next.js', 'Node.js', 'PostgreSQL', 'Firebase'],
       resumen:
         'Técnico Superior en DAW. Desarrollo aplicaciones web completas con especial cuidado en la seguridad, la protección de datos y las pruebas automáticas.',
       contactar: 'Contactar',
@@ -89,11 +89,11 @@ export const textos = {
       grupos: [
         {
           grupo: 'Frontend',
-          items: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'CSS Modules', 'Tailwind CSS', 'Diseño responsive'],
+          items: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'Vite', 'HTML5', 'CSS3', 'CSS Modules', 'Tailwind CSS', 'PWA', 'Diseño responsive'],
         },
         {
           grupo: 'Backend y datos',
-          items: ['Node.js', 'API REST', 'Firebase Authentication', 'Firestore', 'Validación con Zod'],
+          items: ['Node.js', 'Express', 'API REST', 'PostgreSQL', 'Firebase Authentication', 'Firestore', 'Validación con Zod'],
         },
         {
           grupo: 'Seguridad y pruebas',
@@ -112,6 +112,77 @@ export const textos = {
       demo: 'Ver demo',
       galeria: { titulo: 'Capturas · datos ficticios', ampliar: 'Ampliar', anterior: 'Anterior', siguiente: 'Siguiente', cerrar: 'Cerrar' },
       lista: [
+        {
+          titulo: 'Kynetia · App de entrenamiento y nutrición',
+          contexto: 'Trabajo de Fin de Grado (DAW) · Proyecto propio · 2026',
+          descripcion:
+            'Aplicación web progresiva full stack para planificar, registrar y seguir el entrenamiento, la nutrición y el progreso. El usuario indica sus deportes, sus días y su objetivo, y Kynetia genera un plan de hasta 20 semanas a su medida. Diseñada, desarrollada y publicada por mí de principio a fin.',
+          metricas: [
+            { valor: '20', texto: 'semanas de plan a medida' },
+            { valor: '91', texto: 'ejercicios con técnica animada' },
+            { valor: '370+', texto: 'alimentos en el diario' },
+            { valor: '27', texto: 'deportes disponibles' },
+          ],
+          bloques: [
+            {
+              titulo: 'Qué hace',
+              texto:
+                'Misión diaria y nota de preparación, plan con fases y descargas, registro de series con récords y descanso, diario de comidas con asistente de dieta, gráficas de progreso, medidas y comparación con amigos.',
+            },
+            {
+              titulo: 'Sin conexión y sincronizada',
+              texto:
+                'PWA instalable que guarda primero en el dispositivo, funciona sin red y sincroniza entre dispositivos con control de versión para detectar conflictos. Avisos push con la app cerrada.',
+            },
+            {
+              titulo: 'Seguridad',
+              texto:
+                'Contraseñas con scrypt, sesión en cookie HttpOnly guardando solo el hash del token, bloqueo tras 5 intentos fallidos, límite de peticiones por IP y comprobación de origen en cada cambio.',
+            },
+            {
+              titulo: 'Calidad',
+              texto:
+                'Pruebas de la lógica y de la API, y una prueba de la interfaz de principio a fin con Playwright en Chromium, todo en GitHub Actions en cada push. Gráficas, exportación a Excel y avisos push sin librerías externas.',
+            },
+          ],
+          diagramas: [
+            {
+              titulo: 'Cómo viajan los datos',
+              pasos: [
+                { titulo: 'Dispositivo', detalle: 'Se guarda al momento y funciona sin conexión' },
+                { titulo: 'Sincronización', detalle: 'Sube los cambios en menos de un segundo' },
+                { titulo: 'API Express', detalle: 'Sesión segura y control de versión (409 si hay conflicto)' },
+                { titulo: 'PostgreSQL', detalle: 'Datos en Neon, con tablas para estadísticas' },
+              ],
+            },
+            {
+              titulo: 'Cadena de calidad',
+              pasos: [
+                { titulo: 'Push', detalle: 'Git y GitHub' },
+                { titulo: 'Pruebas', detalle: 'Lógica y compilación' },
+                { titulo: 'Base de datos', detalle: 'PostgreSQL 16 temporal' },
+                { titulo: 'Playwright', detalle: 'Usuario nuevo de principio a fin' },
+                { titulo: 'Vercel', detalle: 'Publicación automática' },
+              ],
+            },
+          ],
+          formatoCapturas: 'movil',
+          tituloCapturas: 'Capturas en el móvil · cuenta de ejemplo',
+          capturas: [
+            { src: '/proyecto/kynetia/acceso.jpg', texto: 'Acceso' },
+            { src: '/proyecto/kynetia/hoy.jpg', texto: 'Hoy' },
+            { src: '/proyecto/kynetia/preparacion.jpg', texto: 'Preparación' },
+            { src: '/proyecto/kynetia/entreno.jpg', texto: 'Entreno' },
+            { src: '/proyecto/kynetia/plan.jpg', texto: 'Plan' },
+            { src: '/proyecto/kynetia/comida.jpg', texto: 'Comida' },
+            { src: '/proyecto/kynetia/progreso.jpg', texto: 'Progreso' },
+          ],
+          tecnologias: ['React', 'Vite', 'Node.js', 'Express', 'PostgreSQL', 'PWA', 'Playwright', 'GitHub Actions', 'Vercel'],
+          repo: 'https://github.com/PRomeroCruz/kynetia',
+          demo: 'https://kynetia.vercel.app',
+          portada: '/proyecto/kynetia/escritorio.jpg',
+          destacado: true,
+        },
         {
           titulo: 'Educa360 · Portal de consultas médicas',
           contexto: 'EDUCA360, S.L. · Prácticas FCT · Sep – Nov 2026',
@@ -295,8 +366,8 @@ export const textos = {
       disponible: 'Available to start immediately',
       saludo: "Hi, I'm",
       puesto: 'Junior Web Developer · Full Stack',
-      especialidad: 'React · Next.js · Node.js · Firebase',
-      stack: ['React', 'Next.js', 'Node.js', 'Firebase'],
+      especialidad: 'React · Next.js · Node.js · PostgreSQL · Firebase',
+      stack: ['React', 'Next.js', 'Node.js', 'PostgreSQL', 'Firebase'],
       resumen:
         'Web Application Development graduate. I build complete web applications with a strong focus on security, data protection and automated testing.',
       contactar: 'Get in touch',
@@ -341,11 +412,11 @@ export const textos = {
       grupos: [
         {
           grupo: 'Frontend',
-          items: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML5', 'CSS3', 'CSS Modules', 'Tailwind CSS', 'Responsive design'],
+          items: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'Vite', 'HTML5', 'CSS3', 'CSS Modules', 'Tailwind CSS', 'PWA', 'Responsive design'],
         },
         {
           grupo: 'Backend & data',
-          items: ['Node.js', 'REST APIs', 'Firebase Authentication', 'Firestore', 'Validation with Zod'],
+          items: ['Node.js', 'Express', 'REST APIs', 'PostgreSQL', 'Firebase Authentication', 'Firestore', 'Validation with Zod'],
         },
         {
           grupo: 'Security & testing',
@@ -364,6 +435,77 @@ export const textos = {
       demo: 'Live demo',
       galeria: { titulo: 'Screenshots · sample data', ampliar: 'Enlarge', anterior: 'Previous', siguiente: 'Next', cerrar: 'Close' },
       lista: [
+        {
+          titulo: 'Kynetia · Training and nutrition app',
+          contexto: 'Final degree project (DAW) · Own project · 2026',
+          descripcion:
+            'Full stack progressive web app to plan, log and track training, nutrition and progress. Users enter their sports, available days and goal, and Kynetia builds a tailored plan of up to 20 weeks. Designed, built and deployed by me end to end.',
+          metricas: [
+            { valor: '20', texto: 'weeks of tailored plan' },
+            { valor: '91', texto: 'exercises with animated technique' },
+            { valor: '370+', texto: 'foods in the diary' },
+            { valor: '27', texto: 'sports available' },
+          ],
+          bloques: [
+            {
+              titulo: 'What it does',
+              texto:
+                'Daily mission and readiness score, plan with phases and deloads, set logging with records and rest timer, food diary with a diet assistant, progress charts, body measurements and comparison with friends.',
+            },
+            {
+              titulo: 'Offline and synced',
+              texto:
+                'Installable PWA that saves to the device first, works without a connection and syncs across devices with versioning to detect conflicts. Push notifications even when the app is closed.',
+            },
+            {
+              titulo: 'Security',
+              texto:
+                'Passwords hashed with scrypt, session in an HttpOnly cookie storing only the token hash, lockout after 5 failed attempts, per-IP rate limiting and origin checks on every change.',
+            },
+            {
+              titulo: 'Quality',
+              texto:
+                'Logic and API tests plus an end-to-end UI test with Playwright in Chromium, all running on GitHub Actions on every push. Charts, Excel export and push notifications built without external libraries.',
+            },
+          ],
+          diagramas: [
+            {
+              titulo: 'How data flows',
+              pasos: [
+                { titulo: 'Device', detalle: 'Saved instantly, works offline' },
+                { titulo: 'Sync', detalle: 'Uploads changes in under a second' },
+                { titulo: 'Express API', detalle: 'Secure session and versioning (409 on conflict)' },
+                { titulo: 'PostgreSQL', detalle: 'Data on Neon, with tables for statistics' },
+              ],
+            },
+            {
+              titulo: 'Quality pipeline',
+              pasos: [
+                { titulo: 'Push', detalle: 'Git and GitHub' },
+                { titulo: 'Tests', detalle: 'Logic and build' },
+                { titulo: 'Database', detalle: 'Temporary PostgreSQL 16' },
+                { titulo: 'Playwright', detalle: 'New user, end to end' },
+                { titulo: 'Vercel', detalle: 'Automatic deployment' },
+              ],
+            },
+          ],
+          formatoCapturas: 'movil',
+          tituloCapturas: 'Mobile screenshots · sample account',
+          capturas: [
+            { src: '/proyecto/kynetia/acceso.jpg', texto: 'Sign in' },
+            { src: '/proyecto/kynetia/hoy.jpg', texto: 'Today' },
+            { src: '/proyecto/kynetia/preparacion.jpg', texto: 'Readiness' },
+            { src: '/proyecto/kynetia/entreno.jpg', texto: 'Workout' },
+            { src: '/proyecto/kynetia/plan.jpg', texto: 'Plan' },
+            { src: '/proyecto/kynetia/comida.jpg', texto: 'Food' },
+            { src: '/proyecto/kynetia/progreso.jpg', texto: 'Progress' },
+          ],
+          tecnologias: ['React', 'Vite', 'Node.js', 'Express', 'PostgreSQL', 'PWA', 'Playwright', 'GitHub Actions', 'Vercel'],
+          repo: 'https://github.com/PRomeroCruz/kynetia',
+          demo: 'https://kynetia.vercel.app',
+          portada: '/proyecto/kynetia/escritorio.jpg',
+          destacado: true,
+        },
         {
           titulo: 'Educa360 · Medical appointments portal',
           contexto: 'EDUCA360, S.L. · Internship · Sep – Nov 2026',

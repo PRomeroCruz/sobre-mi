@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 // Número que cuenta desde 0 hasta su valor cuando aparece en pantalla
 export default function Contador({ valor, duracion = 1400 }) {
   const final = parseInt(valor, 10)
+  const sufijo = String(valor).replace(/^\d+/, '') // p. ej. el "+" de "370+"
   const ref = useRef(null)
   const [actual, setActual] = useState(0)
 
@@ -34,5 +35,10 @@ export default function Contador({ valor, duracion = 1400 }) {
   }, [final, duracion])
 
   if (isNaN(final)) return <span>{valor}</span>
-  return <span ref={ref}>{actual}</span>
+  return (
+    <span ref={ref}>
+      {actual}
+      {sufijo}
+    </span>
+  )
 }

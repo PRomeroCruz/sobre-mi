@@ -2158,3 +2158,42 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Galería de capturas de móvil: tiras verticales con forma de teléfono */
+.galeria__miniaturas--movil {
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.8rem;
+}
+
+.galeria__miniaturas--movil .galeria__navegador {
+  display: none;
+}
+
+.galeria__miniaturas--movil .galeria__miniatura {
+  border-radius: 16px;
+}
+
+.galeria__miniaturas--movil .galeria__miniatura img {
+  aspect-ratio: 9 / 19.5;
+  object-fit: cover;
+  object-position: top;
+}
+
+.galeria__miniaturas--movil .galeria__pie {
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 960px) {
+  .galeria__miniaturas--movil {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .galeria__miniaturas--movil {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+  }
+}

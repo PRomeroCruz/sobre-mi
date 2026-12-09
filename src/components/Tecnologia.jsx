@@ -16,6 +16,8 @@ const LOGOS = {
   'css modules': ['css3/css3-original.svg'],
   'tailwind css': ['tailwindcss/tailwindcss-original.svg'],
   'node.js': ['nodejs/nodejs-original.svg'],
+  express: ['express/express-original.svg', true],
+  postgresql: ['postgresql/postgresql-original.svg'],
   firebase: ['firebase/firebase-original.svg'],
   'firebase auth': ['firebase/firebase-original.svg'],
   'firebase authentication': ['firebase/firebase-original.svg'],
